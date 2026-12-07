@@ -74,7 +74,7 @@ jobs:
         shell: bash
         run: |
           PACKAGE_NAME="$(node -p "require('./package.json').name")"
-          EXPECTED_PACKAGE="@ndt-digital/cnpj-db-loader"
+          EXPECTED_PACKAGE="@danielarndt0/cnpj-db-loader"
 
           if [ "$PACKAGE_NAME" != "$EXPECTED_PACKAGE" ]; then
             echo "Unexpected package name: '$PACKAGE_NAME'"
@@ -118,6 +118,19 @@ jobs:
 
           if [ "$ACTUAL_VERSION" != "$EXPECTED_VERSION" ]; then
             echo "CLI version does not match release tag."
+            exit 1
+          fi
+
+      - name: Set GitHub Packages scope
+        shell: bash
+        run: |
+          npm pkg set name="@ndt-digital/cnpj-db-loader"
+          PACKAGE_NAME="$(node -p "require('./package.json').name")"
+          EXPECTED_PACKAGE="@ndt-digital/cnpj-db-loader"
+
+          if [ "$PACKAGE_NAME" != "$EXPECTED_PACKAGE" ]; then
+            echo "Unexpected GitHub Packages name: '$PACKAGE_NAME'"
+            echo "Expected: '$EXPECTED_PACKAGE'"
             exit 1
           fi
 
