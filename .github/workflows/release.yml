@@ -1,4 +1,4 @@
-name: Release and Publish Package
+name: Release and Publish Package to GitHub Packages
 
 on:
   release:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       tag_name:
-        description: "Release tag to publish, for example v2.3.1"
+        description: "Release tag to publish, for example v3.0.1"
         required: true
         type: string
       prerelease:
@@ -70,12 +70,24 @@ jobs:
         with:
           ref: ${{ steps.release.outputs.tag_name }}
 
+      - name: Validate package scope
+        shell: bash
+        run: |
+          PACKAGE_NAME="$(node -p "require('./package.json').name")"
+          EXPECTED_PACKAGE="@ndt-digital/cnpj-db-loader"
+
+          if [ "$PACKAGE_NAME" != "$EXPECTED_PACKAGE" ]; then
+            echo "Unexpected package name: '$PACKAGE_NAME'"
+            echo "Expected: '$EXPECTED_PACKAGE'"
+            exit 1
+          fi
+
       - name: Setup Node for GitHub Packages
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 24
           registry-url: https://npm.pkg.github.com
-          scope: "@danielarndt0"
+          scope: "@ndt-digital"
           cache: npm
 
       - name: Sync package version with release tag
