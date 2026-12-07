@@ -1,6 +1,6 @@
 # CNPJ DB Loader
 
-[![npm](https://img.shields.io/npm/v/@ndt-digital/cnpj-db-loader)](https://www.npmjs.com/package/@ndt-digital/cnpj-db-loader)
+[![npm](https://img.shields.io/npm/v/@danielarndt0/cnpj-db-loader)](https://www.npmjs.com/package/@danielarndt0/cnpj-db-loader)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](./LICENSE)
 
@@ -37,7 +37,7 @@ O motor 7-Zip usado na extração já acompanha o pacote.
 Instale globalmente pelo npm:
 
 ```bash
-npm install -g @ndt-digital/cnpj-db-loader
+npm install -g @danielarndt0/cnpj-db-loader
 ```
 
 Confira a instalação:
@@ -55,7 +55,7 @@ cdl --help
 Sem instalação global:
 
 ```bash
-npx @ndt-digital/cnpj-db-loader --help
+npx @danielarndt0/cnpj-db-loader --help
 ```
 
 ## Início rápido

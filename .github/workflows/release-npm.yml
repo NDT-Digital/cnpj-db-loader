@@ -73,7 +73,7 @@ jobs:
         shell: bash
         run: |
           PACKAGE_NAME="$(node -p "require('./package.json').name")"
-          EXPECTED_PACKAGE="@ndt-digital/cnpj-db-loader"
+          EXPECTED_PACKAGE="@danielarndt0/cnpj-db-loader"
 
           if [ "$PACKAGE_NAME" != "$EXPECTED_PACKAGE" ]; then
             echo "Unexpected package name: '$PACKAGE_NAME'"
