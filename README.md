@@ -10,6 +10,8 @@ O CNPJ DB Loader cuida do fluxo completo: download, extração, validação, san
 
 > A versão 3.0.0 suporta CNPJs numéricos e alfanuméricos e gera tabelas e colunas em português.
 
+> **OBS.:** As versões do GitHub Packages publicadas antes da `v3.0.1` permanecem disponíveis no [GitHub Packages da conta pessoal DanielArndt0](https://github.com/users/DanielArndt0/packages/npm/package/cnpj-db-loader).
+
 ## O que ele faz
 
 - baixa os arquivos mensais de CNPJ da Receita Federal;
