@@ -1,6 +1,6 @@
 # CNPJ DB Loader
 
-[![npm](https://img.shields.io/npm/v/@danielarndt0/cnpj-db-loader)](https://www.npmjs.com/package/@danielarndt0/cnpj-db-loader)
+[![npm](https://img.shields.io/npm/v/@ndt-digital/cnpj-db-loader)](https://www.npmjs.com/package/@ndt-digital/cnpj-db-loader)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D20-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](./LICENSE)
 
@@ -37,7 +37,7 @@ O motor 7-Zip usado na extração já acompanha o pacote.
 Instale globalmente pelo npm:
 
 ```bash
-npm install -g @danielarndt0/cnpj-db-loader
+npm install -g @ndt-digital/cnpj-db-loader
 ```
 
 Confira a instalação:
@@ -55,7 +55,7 @@ cdl --help
 Sem instalação global:
 
 ```bash
-npx @danielarndt0/cnpj-db-loader --help
+npx @ndt-digital/cnpj-db-loader --help
 ```
 
 ## Início rápido
@@ -279,13 +279,13 @@ A importação gera logs estruturados em JSON e JSONL com progresso, erros, mét
 
 ## Documentação
 
-- [Guia de uso](https://github.com/DanielArndt0/cnpj-db-loader/blob/main/docs/usage.md)
-- [Referência de comandos](https://github.com/DanielArndt0/cnpj-db-loader/blob/main/docs/commands.md)
-- [Integração com a Receita Federal](https://github.com/DanielArndt0/cnpj-db-loader/blob/main/docs/federal-revenue.md)
-- [Sanitização](https://github.com/DanielArndt0/cnpj-db-loader/blob/main/docs/sanitize.md)
-- [Quarentena](https://github.com/DanielArndt0/cnpj-db-loader/blob/main/docs/quarantine.md)
-- [Importação direta no PostgreSQL](https://github.com/DanielArndt0/cnpj-db-loader/blob/main/docs/postgres-direct.md)
-- [Arquitetura](https://github.com/DanielArndt0/cnpj-db-loader/blob/main/docs/architecture.md)
+- [Guia de uso](https://github.com/NDT-Digital/cnpj-db-loader/blob/main/docs/usage.md)
+- [Referência de comandos](https://github.com/NDT-Digital/cnpj-db-loader/blob/main/docs/commands.md)
+- [Integração com a Receita Federal](https://github.com/NDT-Digital/cnpj-db-loader/blob/main/docs/federal-revenue.md)
+- [Sanitização](https://github.com/NDT-Digital/cnpj-db-loader/blob/main/docs/sanitize.md)
+- [Quarentena](https://github.com/NDT-Digital/cnpj-db-loader/blob/main/docs/quarantine.md)
+- [Importação direta no PostgreSQL](https://github.com/NDT-Digital/cnpj-db-loader/blob/main/docs/postgres-direct.md)
+- [Arquitetura](https://github.com/NDT-Digital/cnpj-db-loader/blob/main/docs/architecture.md)
 
 ## Licença
 
