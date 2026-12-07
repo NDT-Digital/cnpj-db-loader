@@ -1,5 +1,5 @@
 {
-  "name": "@danielarndt0/cnpj-db-loader",
+  "name": "@ndt-digital/cnpj-db-loader",
   "version": "3.0.0",
   "publishConfig": {
     "access": "public"
@@ -51,12 +51,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DanielArndt0/cnpj-db-loader.git"
+    "url": "git+https://github.com/NDT-Digital/cnpj-db-loader.git"
   },
   "bugs": {
-    "url": "https://github.com/DanielArndt0/cnpj-db-loader/issues"
+    "url": "https://github.com/NDT-Digital/cnpj-db-loader/issues"
   },
-  "homepage": "https://github.com/DanielArndt0/cnpj-db-loader#readme",
+  "homepage": "https://github.com/NDT-Digital/cnpj-db-loader#readme",
   "scripts": {
     "clean": "rimraf dist",
     "build": "tsup",
