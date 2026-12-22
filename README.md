@@ -32,6 +32,8 @@ O CNPJ DB Loader cuida do fluxo completo: download, extração, validação, san
 - espaço em disco suficiente para os arquivos mensais e o banco gerado;
 - `psql` apenas para aplicar o schema ou usar a importação direta.
 
+O requisito `engines.node >=20` é mantido para compatibilidade de instalação. O Node.js 20 está fora do suporte de segurança; use uma versão LTS suportada e atualizada. O CI valida Node.js 22.24.0 e 24.24.0, e os workflows de publicação utilizam 24.24.0. A linha 20 não faz mais parte da matriz de CI.
+
 O motor 7-Zip usado na extração já acompanha o pacote.
 
 ## Instalação
